@@ -1,0 +1,18 @@
+.home {
+  padding: 20px;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.end-message {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 18px;
+  color: #6b7280;
+}
